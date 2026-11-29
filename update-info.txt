@@ -1,3 +1,5 @@
-Neu in KartenScan 0.30.38 (77):
-- Die automatische Cardmarket-Anmeldung setzt die Prüfung nach einem Seitenwechsel oder nach der Rückkehr zur App fort. Bereits abgesendete Anmeldedaten werden dafür nicht erneut übermittelt.
-- Ungelesene Chats werden auch erkannt, wenn Cardmarket die Markierung an der Nachrichtenzeile statt direkt am Chatlink anzeigt. Die Markierung und die Zahl am Nachrichten-Tab aktualisieren sich gemeinsam.
+Neu in KartenScan 0.30.39 (78)
+
+- Die Packliste zeigt passende Fächer mit Ordner, Seite und Fach. Bei mehreren Möglichkeiten kannst du auswählen, woher du die Karten genommen hast.
+- Bestätigt Cardmarket den Versand, bucht KartenScan die zugeordneten Karten aus und gleicht die Änderung mit dem zweiten iPhone ab.
+- Der Versand bleibt bei unklarer Lagerzuordnung möglich. Das entnommene Fach kannst du auch danach in der Bestellung bestätigen.

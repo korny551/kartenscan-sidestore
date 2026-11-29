@@ -20,12 +20,12 @@
       },
       "versions": [
         {
-          "version": "0.30.38",
-          "buildVersion": "77",
-          "date": "2026-11-24T22:58:47Z",
-          "localizedDescription": "Neu in KartenScan 0.30.38 (77):\n- Die automatische Cardmarket-Anmeldung setzt die Prüfung nach einem Seitenwechsel oder nach der Rückkehr zur App fort. Bereits abgesendete Anmeldedaten werden dafür nicht erneut übermittelt.\n- Ungelesene Chats werden auch erkannt, wenn Cardmarket die Markierung an der Nachrichtenzeile statt direkt am Chatlink anzeigt. Die Markierung und die Zahl am Nachrichten-Tab aktualisieren sich gemeinsam.",
-          "downloadURL": "https://raw.githubusercontent.com/korny551/kartenscan-sidestore/main/KartenScan-0.30.38-77.ipa",
-          "size": 6257686,
+          "version": "0.30.39",
+          "buildVersion": "78",
+          "date": "2026-11-29T12:25:37Z",
+          "localizedDescription": "Neu in KartenScan 0.30.39 (78)\n\n- Die Packliste zeigt passende Fächer mit Ordner, Seite und Fach. Bei mehreren Möglichkeiten kannst du auswählen, woher du die Karten genommen hast.\n- Bestätigt Cardmarket den Versand, bucht KartenScan die zugeordneten Karten aus und gleicht die Änderung mit dem zweiten iPhone ab.\n- Der Versand bleibt bei unklarer Lagerzuordnung möglich. Das entnommene Fach kannst du auch danach in der Bestellung bestätigen.",
+          "downloadURL": "https://raw.githubusercontent.com/korny551/kartenscan-sidestore/main/KartenScan-0.30.39-78.ipa",
+          "size": 6283741,
           "minOSVersion": "17.0"
         }
       ],
@@ -34,22 +34,22 @@
           "track": "stable",
           "releases": [
             {
-              "version": "0.30.38",
-              "buildVersion": "77",
-              "date": "2026-11-24T22:58:47Z",
-              "localizedDescription": "Neu in KartenScan 0.30.38 (77):\n- Die automatische Cardmarket-Anmeldung setzt die Prüfung nach einem Seitenwechsel oder nach der Rückkehr zur App fort. Bereits abgesendete Anmeldedaten werden dafür nicht erneut übermittelt.\n- Ungelesene Chats werden auch erkannt, wenn Cardmarket die Markierung an der Nachrichtenzeile statt direkt am Chatlink anzeigt. Die Markierung und die Zahl am Nachrichten-Tab aktualisieren sich gemeinsam.",
-              "downloadURL": "https://raw.githubusercontent.com/korny551/kartenscan-sidestore/main/KartenScan-0.30.38-77.ipa",
-              "size": 6257686,
+              "version": "0.30.39",
+              "buildVersion": "78",
+              "date": "2026-11-29T12:25:37Z",
+              "localizedDescription": "Neu in KartenScan 0.30.39 (78)\n\n- Die Packliste zeigt passende Fächer mit Ordner, Seite und Fach. Bei mehreren Möglichkeiten kannst du auswählen, woher du die Karten genommen hast.\n- Bestätigt Cardmarket den Versand, bucht KartenScan die zugeordneten Karten aus und gleicht die Änderung mit dem zweiten iPhone ab.\n- Der Versand bleibt bei unklarer Lagerzuordnung möglich. Das entnommene Fach kannst du auch danach in der Bestellung bestätigen.",
+              "downloadURL": "https://raw.githubusercontent.com/korny551/kartenscan-sidestore/main/KartenScan-0.30.39-78.ipa",
+              "size": 6283741,
               "minOSVersion": "17.0"
             }
           ]
         }
       ],
-      "version": "0.30.38",
-      "versionDate": "2026-11-24T22:58:47Z",
-      "versionDescription": "Neu in KartenScan 0.30.38 (77):\n- Die automatische Cardmarket-Anmeldung setzt die Prüfung nach einem Seitenwechsel oder nach der Rückkehr zur App fort. Bereits abgesendete Anmeldedaten werden dafür nicht erneut übermittelt.\n- Ungelesene Chats werden auch erkannt, wenn Cardmarket die Markierung an der Nachrichtenzeile statt direkt am Chatlink anzeigt. Die Markierung und die Zahl am Nachrichten-Tab aktualisieren sich gemeinsam.",
-      "downloadURL": "https://raw.githubusercontent.com/korny551/kartenscan-sidestore/main/KartenScan-0.30.38-77.ipa",
-      "size": 6257686,
+      "version": "0.30.39",
+      "versionDate": "2026-11-29T12:25:37Z",
+      "versionDescription": "Neu in KartenScan 0.30.39 (78)\n\n- Die Packliste zeigt passende Fächer mit Ordner, Seite und Fach. Bei mehreren Möglichkeiten kannst du auswählen, woher du die Karten genommen hast.\n- Bestätigt Cardmarket den Versand, bucht KartenScan die zugeordneten Karten aus und gleicht die Änderung mit dem zweiten iPhone ab.\n- Der Versand bleibt bei unklarer Lagerzuordnung möglich. Das entnommene Fach kannst du auch danach in der Bestellung bestätigen.",
+      "downloadURL": "https://raw.githubusercontent.com/korny551/kartenscan-sidestore/main/KartenScan-0.30.39-78.ipa",
+      "size": 6283741,
       "minOSVersion": "17.0"
     }
   ]
