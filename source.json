@@ -20,12 +20,12 @@
       },
       "versions": [
         {
-          "version": "0.30.39",
-          "buildVersion": "78",
-          "date": "2026-11-29T12:25:37Z",
-          "localizedDescription": "Neu in KartenScan 0.30.39 (78)\n\n- Die Packliste zeigt passende Fächer mit Ordner, Seite und Fach. Bei mehreren Möglichkeiten kannst du auswählen, woher du die Karten genommen hast.\n- Bestätigt Cardmarket den Versand, bucht KartenScan die zugeordneten Karten aus und gleicht die Änderung mit dem zweiten iPhone ab.\n- Der Versand bleibt bei unklarer Lagerzuordnung möglich. Das entnommene Fach kannst du auch danach in der Bestellung bestätigen.",
-          "downloadURL": "https://raw.githubusercontent.com/korny551/kartenscan-sidestore/main/KartenScan-0.30.39-78.ipa",
-          "size": 6283741,
+          "version": "0.30.40",
+          "buildVersion": "79",
+          "date": "2026-12-13T21:35:45Z",
+          "localizedDescription": "Neu in KartenScan 0.30.40 (79)\n\n- Der Versand bleibt möglich, auch wenn zwei iPhones unterschiedliche Fächer zuordnen. In diesem Fall wartet die Lagerausbuchung auf eine eindeutige Zuordnung.\n- Stapel mit ungeklärten Veröffentlichungen behalten ihre Scans und Nachweise und sind vor versehentlichem Löschen geschützt.\n- Ein höherer Onlinebestand allein gilt nicht als Veröffentlichungsnachweis. Ein neues Angebot kann über seine genaue Cardmarket-Artikel-ID bestätigt werden.\n- Beim Wechsel von der Kamera zum Einsortieren wird die letzte erfasste Karte zuerst gespeichert.",
+          "downloadURL": "https://raw.githubusercontent.com/korny551/kartenscan-sidestore/main/KartenScan-0.30.40-79.ipa",
+          "size": 6136211,
           "minOSVersion": "17.0"
         }
       ],
@@ -34,22 +34,22 @@
           "track": "stable",
           "releases": [
             {
-              "version": "0.30.39",
-              "buildVersion": "78",
-              "date": "2026-11-29T12:25:37Z",
-              "localizedDescription": "Neu in KartenScan 0.30.39 (78)\n\n- Die Packliste zeigt passende Fächer mit Ordner, Seite und Fach. Bei mehreren Möglichkeiten kannst du auswählen, woher du die Karten genommen hast.\n- Bestätigt Cardmarket den Versand, bucht KartenScan die zugeordneten Karten aus und gleicht die Änderung mit dem zweiten iPhone ab.\n- Der Versand bleibt bei unklarer Lagerzuordnung möglich. Das entnommene Fach kannst du auch danach in der Bestellung bestätigen.",
-              "downloadURL": "https://raw.githubusercontent.com/korny551/kartenscan-sidestore/main/KartenScan-0.30.39-78.ipa",
-              "size": 6283741,
+              "version": "0.30.40",
+              "buildVersion": "79",
+              "date": "2026-12-13T21:35:45Z",
+              "localizedDescription": "Neu in KartenScan 0.30.40 (79)\n\n- Der Versand bleibt möglich, auch wenn zwei iPhones unterschiedliche Fächer zuordnen. In diesem Fall wartet die Lagerausbuchung auf eine eindeutige Zuordnung.\n- Stapel mit ungeklärten Veröffentlichungen behalten ihre Scans und Nachweise und sind vor versehentlichem Löschen geschützt.\n- Ein höherer Onlinebestand allein gilt nicht als Veröffentlichungsnachweis. Ein neues Angebot kann über seine genaue Cardmarket-Artikel-ID bestätigt werden.\n- Beim Wechsel von der Kamera zum Einsortieren wird die letzte erfasste Karte zuerst gespeichert.",
+              "downloadURL": "https://raw.githubusercontent.com/korny551/kartenscan-sidestore/main/KartenScan-0.30.40-79.ipa",
+              "size": 6136211,
               "minOSVersion": "17.0"
             }
           ]
         }
       ],
-      "version": "0.30.39",
-      "versionDate": "2026-11-29T12:25:37Z",
-      "versionDescription": "Neu in KartenScan 0.30.39 (78)\n\n- Die Packliste zeigt passende Fächer mit Ordner, Seite und Fach. Bei mehreren Möglichkeiten kannst du auswählen, woher du die Karten genommen hast.\n- Bestätigt Cardmarket den Versand, bucht KartenScan die zugeordneten Karten aus und gleicht die Änderung mit dem zweiten iPhone ab.\n- Der Versand bleibt bei unklarer Lagerzuordnung möglich. Das entnommene Fach kannst du auch danach in der Bestellung bestätigen.",
-      "downloadURL": "https://raw.githubusercontent.com/korny551/kartenscan-sidestore/main/KartenScan-0.30.39-78.ipa",
-      "size": 6283741,
+      "version": "0.30.40",
+      "versionDate": "2026-12-13T21:35:45Z",
+      "versionDescription": "Neu in KartenScan 0.30.40 (79)\n\n- Der Versand bleibt möglich, auch wenn zwei iPhones unterschiedliche Fächer zuordnen. In diesem Fall wartet die Lagerausbuchung auf eine eindeutige Zuordnung.\n- Stapel mit ungeklärten Veröffentlichungen behalten ihre Scans und Nachweise und sind vor versehentlichem Löschen geschützt.\n- Ein höherer Onlinebestand allein gilt nicht als Veröffentlichungsnachweis. Ein neues Angebot kann über seine genaue Cardmarket-Artikel-ID bestätigt werden.\n- Beim Wechsel von der Kamera zum Einsortieren wird die letzte erfasste Karte zuerst gespeichert.",
+      "downloadURL": "https://raw.githubusercontent.com/korny551/kartenscan-sidestore/main/KartenScan-0.30.40-79.ipa",
+      "size": 6136211,
       "minOSVersion": "17.0"
     }
   ]

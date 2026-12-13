@@ -1,5 +1,6 @@
-Neu in KartenScan 0.30.39 (78)
+Neu in KartenScan 0.30.40 (79)
 
-- Die Packliste zeigt passende Fächer mit Ordner, Seite und Fach. Bei mehreren Möglichkeiten kannst du auswählen, woher du die Karten genommen hast.
-- Bestätigt Cardmarket den Versand, bucht KartenScan die zugeordneten Karten aus und gleicht die Änderung mit dem zweiten iPhone ab.
-- Der Versand bleibt bei unklarer Lagerzuordnung möglich. Das entnommene Fach kannst du auch danach in der Bestellung bestätigen.
+- Der Versand bleibt möglich, auch wenn zwei iPhones unterschiedliche Fächer zuordnen. In diesem Fall wartet die Lagerausbuchung auf eine eindeutige Zuordnung.
+- Stapel mit ungeklärten Veröffentlichungen behalten ihre Scans und Nachweise und sind vor versehentlichem Löschen geschützt.
+- Ein höherer Onlinebestand allein gilt nicht als Veröffentlichungsnachweis. Ein neues Angebot kann über seine genaue Cardmarket-Artikel-ID bestätigt werden.
+- Beim Wechsel von der Kamera zum Einsortieren wird die letzte erfasste Karte zuerst gespeichert.
